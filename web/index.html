@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>THE PLAYROOM ♡</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header class="header">
+            <div class="header-decoration">୨୧ ───────── ୨୧</div>
+            <h1>THE PLAYROOM</h1>
+            <p>Welcome to her little world ♡</p>
+            <div class="header-decoration">♡ ✿ ♡ ✿ ♡</div>
+        </header>
+
+        <nav class="navigation">
+            <button class="nav-btn active" data-page="house">⌂ Her House</button>
+            <button class="nav-btn" data-page="about">♡ About</button>
+        </nav>
+
+        <section id="house" class="page active">
+
+            <div class="section-heading">
+                <h2>୨୧ Her Little Home ୨୧</h2>
+                <p>There's something special in every corner...</p>
+            </div>
+
+            <div class="game-layout">
+
+                <div class="game-area">
+                    <canvas
+                        id="house-map"
+                        width="960"
+                        height="640"
+                        tabindex="0"
+                        aria-label="Explore the house using your keyboard"
+                    ></canvas>
+                </div>
+
+                <aside class="side-panel">
+
+                    <div class="character-card">
+                        <div class="character-frame">
+                            <img
+                                src="assets/img/mascot.png"
+                                alt="Your character"
+                                id="mascot-preview"
+                            >
+                        </div>
+
+                        <h3>Little One ♡</h3>
+                        <p>Professional daydreamer</p>
+                        <span class="mood">♡ Feeling cozy</span>
+                    </div>
+
+                    <div class="controls-card">
+                        <h3>How to play</h3>
+                        <p><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></p>
+                        <p>or arrow keys to move</p>
+                        <p><kbd>E</kbd> Interact nearby</p>
+                        <p>Click furniture to interact!</p>
+                    </div>
+
+                    <div class="room-card">
+                        <h3>Rooms to explore</h3>
+                        <p>♡ Living room</p>
+                        <p>♡ Bedroom</p>
+                        <p>♡ Library</p>
+                        <p>♡ Game room</p>
+                        <p>🔒 Secret attic</p>
+                    </div>
+
+                </aside>
+
+            </div>
+
+            <div class="dialogue-box">
+                <div class="dialogue-avatar">♡</div>
+
+                <div class="dialogue-content">
+                    <strong id="character-name">Little One</strong>
+                    <p id="character-dialogue-text">
+                        Oh! A visitor! Welcome to my house!
+                    </p>
+                </div>
+            </div>
+
+            <button id="attic-button" class="attic-button">
+                🔒 Knock on the attic door
+            </button>
+
+        </section>
+
+        <section id="about" class="page">
+
+            <div class="section-heading">
+                <h2>♡ A Little About Her ♡</h2>
+                <p>Every little detail has a story.</p>
+            </div>
+
+            <div class="about-card">
+                <h3>Welcome to THE PLAYROOM!</h3>
+                <p>
+                    This is a tiny world belonging to one very curious girl.
+                    Explore her house, interact with her belongings,
+                    and maybe discover a few secrets.
+                </p>
+                <p>There is always more than meets the eye... ♡</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Made with love, sugar and a little bit of magic ✿</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
