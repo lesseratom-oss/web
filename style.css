@@ -1,0 +1,305 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+:root {
+    --pink: #f5b9d2;
+    --dark-pink: #d77fa8;
+    --light-pink: #fff0f6;
+    --lavender: #e8dcfa;
+    --cream: #fffaf0;
+    --text: #79546c;
+    --border: #e8b6ce;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f9dce9;
+    color: var(--text);
+    font-family: 'Nunito', sans-serif;
+    padding: 24px;
+}
+
+.game-container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 25px;
+    background: var(--cream);
+    border: 4px solid var(--border);
+    border-radius: 25px;
+    box-shadow: 0 12px 35px #c77d9c30;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    color: var(--dark-pink);
+    letter-spacing: 5px;
+    text-shadow: 2px 3px #f8d6e5;
+}
+
+.header p {
+    margin: 8px;
+    font-weight: 700;
+}
+
+.header-decoration {
+    color: #d99abb;
+    letter-spacing: 5px;
+    margin: 10px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 30px;
+}
+
+button {
+    font-family: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nav-btn,
+.attic-button {
+    padding: 12px 22px;
+    background: var(--light-pink);
+    color: var(--text);
+    border: 2px solid var(--border);
+    border-radius: 15px;
+}
+
+.nav-btn:hover,
+.attic-button:hover {
+    background: var(--pink);
+    transform: translateY(-2px);
+}
+
+.nav-btn.active {
+    background: var(--pink);
+    border-color: var(--dark-pink);
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    color: var(--dark-pink);
+    font-size: 26px;
+}
+
+.section-heading p {
+    margin-top: 5px;
+}
+
+.game-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 20px;
+    align-items: start;
+}
+
+.game-area {
+    background: #f1d7e4;
+    border: 5px solid #e4aac5;
+    border-radius: 18px;
+    padding: 8px;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 9px;
+    image-rendering: pixelated;
+    outline: none;
+}
+
+.side-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.character-card,
+.controls-card,
+.room-card {
+    padding: 15px;
+    text-align: center;
+    background: #fff0f6;
+    border: 2px solid #edc4d8;
+    border-radius: 17px;
+}
+
+.character-frame {
+    width: 105px;
+    height: 105px;
+    margin: 0 auto 10px;
+    display: grid;
+    place-items: center;
+    background: #f9dce9;
+    border: 3px solid white;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.character-frame img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+}
+
+.character-card h3,
+.controls-card h3,
+.room-card h3 {
+    color: var(--dark-pink);
+    margin-bottom: 7px;
+}
+
+.character-card p {
+    font-size: 13px;
+}
+
+.mood {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 10px;
+    background: #f7d5e5;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.controls-card p,
+.room-card p {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+kbd {
+    background: white;
+    padding: 4px 8px;
+    border: 1px solid #e6b6ce;
+    border-radius: 6px;
+    font-weight: 900;
+}
+
+.dialogue-box {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    max-width: 800px;
+    margin: 22px auto;
+    padding: 17px;
+    background: #fff0f6;
+    border: 3px solid #edc4d8;
+    border-radius: 17px;
+}
+
+.dialogue-avatar {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    background: #f5c3da;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.dialogue-content strong {
+    color: var(--dark-pink);
+}
+
+.dialogue-content p {
+    margin-top: 5px;
+}
+
+.attic-button {
+    display: block;
+    margin: 0 auto;
+}
+
+.about-card {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    text-align: center;
+    line-height: 1.8;
+    background: #fff0f6;
+    border: 3px solid var(--border);
+    border-radius: 20px;
+}
+
+.about-card h3 {
+    color: var(--dark-pink);
+    margin-bottom: 12px;
+}
+
+footer {
+    margin-top: 35px;
+    padding: 15px;
+    text-align: center;
+    color: #bb829f;
+    font-weight: 700;
+}
+
+@media (max-width: 850px) {
+    body {
+        padding: 10px;
+    }
+
+    .game-container {
+        padding: 12px;
+    }
+
+    .game-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .side-panel {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .character-card {
+        grid-row: span 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .side-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .character-card {
+        grid-row: auto;
+    }
+
+    .header h1 {
+        letter-spacing: 2px;
+    }
+}
